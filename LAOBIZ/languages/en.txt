@@ -1,0 +1,535 @@
+Overview
+Point of sale
+Stock movements
+Orders and customers
+Inventory
+Finance and shifts
+Market analysis
+ASEAN E-Commerce & Product Sourcing
+Pending payment
+Packing
+Shipping
+Completed
+Cancelled
+Cash
+Transfer / QR
+Split payment
+Rent
+Advertising
+Electricity
+Payroll
+Transport
+Other
+Import purchases
+Today
+7 days
+30 days
+All
+This month
+Stock in
+Stock out
+Sale
+Return
+Adjustment
+Reserved
+Invalid data
+Save
+Delete
+Edit
+Quantity
+Note
+Cost
+Price
+Total
+Net profit
+Sales
+Expenses
+Phone
+Address
+Customer
+Close
+Refund
+Shipping
+Discount
+Name
+Category
+Period
+Search
+Channel
+Status
+Receipt
+Stock
+Low stock
+Target
+LAK per unit
+Owner
+Cashier
+Points
+Calculate
+Add
+Shift
+Product
+Payment
+No records
+Confirm
+My store
+Thank you for your purchase
+Check code and price
+Duplicate SKU or barcode
+Enable local storage
+Save failed. Check space and back up JSON
+Saved
+Changes in another tab. Reload
+Storage over 80%. Back up JSON
+Loading
+Insufficient stock
+Xaysettha
+Talat Sao
+Demo Data
+Reload demo data
+Clear demo and start a real store
+Audit history
+Settings
+Clothing
+Bags
+Cosmetics
+Mobile accessories
+Cotton shirt
+Tote bag
+Hat
+Scarf
+Silk
+Trousers
+Rose toner
+Moisturizer
+Sunscreen
+Phone case
+USB-C cable
+Headphones
+Chat admin
+Sample rates · LAK
+Open shift
+Delete only the demo and open store login?
+Sign out
+Staff
+Sales & inventory
+Staff demo
+Owner demo
+Online sales
+Stock in/out
+Product records & backups
+Point of sale · Profit analysis · ASEAN trade
+Store access
+Open store
+Demo with sample data
+Device-local profile, no OTP. The owner signs in first and sets a PIN.
+The owner must sign in first and set a PIN
+Ask the owner to add staff first
+Set owner PIN
+Confirm PIN
+PINs do not match
+Switch to cashier?
+Demo
+Live store
+Stored locally
+[Demo] 
+[Estimate]
+[Recorded]
+Source
+AI Profit Doctor
+Check completed orders
+Margin below 10% or expenses above 30%. Review prices and costs.
+Review costs before discounting
+Completed orders
+Sales trend
+AI Decision Support
+Review stock before ordering
+Stock ≤ threshold
+Monthly target
+Recent orders
+Held bills
+Add to bill
+Camera scan
+Scan and press Enter to add the item at its selling price
+Cart
+Hold
+Clear
+Guest / New
+Exact amount
+Save order
+Record only. Verify funds first.
+Insufficient stock
+Added to cart
+Discount per unit
+AI Upsell
+Suggest pairing
+ joint orders
+Rank available products
+Change
+Balance
+No active shift. Order excluded from shift.
+Clear cart?
+Recall
+Delete held bill?
+Hold current order first
+Empty cart
+Check amount and reference
+Paper
+Print / PDF
+Out of stock
+Slow moving
+Profit per unit
+· Slow moving
+Color / Size / Note
+General
+Open orders
+Delete product and retain history?
+Weighted average cost
+Print
+Scanner unavailable. Use USB or type code.
+Check camera access or enter code
+Code not found
+Scan Hub
+Scan
+Camera
+Simulate scan in selected mode
+AI Stock Forecast
+Days left = stock ÷ daily sales
+Review lead time before ordering
+30 days of sales less returns
+ days
+Stock history
+Orders
+10,000 LAK per point before VAT, all periods
+Filter by order date
+Invalid or duplicate number
+Hold order first
+Verify payment
+Cancel and restore stock? Refund separately.
+Shipping excluded. Refund cash first and record after payment.
+Cash drawer
+Over / short
+Cash counted (LAK)
+Opening cash
+Close shift
+Counted
+Completed sales exclude VAT. Returns adjust original orders.
+Date
+Delete expense?
+AI Smart Pricing & Promo
+Bundle
+Bundle above combined cost
+Requires two selling products
+Units sold
+Pair popular items and check margins
+No sales in 30 days
+Offer early access to repeat buyers
+Import
+History
+Unit cost
+Update cost
+Record inventory purchase without double counting
+Country
+Contact
+Below cost
+AI Investment & Finance
+AI Marketing
+Sample prices and trends, not live feeds
+What is today’s profit?
+Which products are low on stock?
+Reorder 50 units of product B — cash impact?
+Suggest a sales caption
+Net cash flow
+Daily values
+Awaiting shipment
+Pending COD
+Normal
+Review
+Urgent
+vs yesterday
+Daily review
+Today and all pending items
+Local analysis
+Ask about profit, inventory or reordering.
+Ask about your shop…
+Send
+Last 7 days
+More questions & audit
+Specify SKU and quantity
+Shift cash before → after
+No open shift
+Immediate cash purchase excluding freight. Check available cash.
+Ready to ship. Message us for details.
+Sold out
+Remaining / threshold
+Answer
+Thailand
+Vietnam
+China
+Malaysia
+Fashion
+Beauty
+Mobile
+Canvas tote
+Wireless earbuds
+Moisturizer
+Cap
+Toner
+AI import cost & profit
+Taxes & fees (₭)
+Min ₭
+Max ₭
+Clear
+Import tools & partners
+Search on the web
+7-day demand
+Sale price per unit
+Gross profit
+Estimate at full sell-through before overhead
+Review order details
+Compare with inventory
+Stock ≤ threshold
+Check remaining days under Scan
+No open shift
+Opening float plus net cash
+Count cash before closing
+Compare ad costs before increasing spend
+Offer early access
+30-day sales × 1.10
+Check stock before raising target by 10%
+Select a topic below
+Send only the topic and aggregates to the server?
+Exported
+Replace store data? Back up JSON first.
+Open separate demo?
+Invalid JSON
+Paste order
+Due date
+Shipping label
+Transfer slip
+Carrier
+Tracking number
+Outstanding
+Received
+Awaiting remittance
+Expiry
+Commission
+Branch
+Transfer stock
+Profit and loss
+Record receipt
+Payables
+Receivables
+Attendance
+COD
+Credit
+Sender
+Recipient
+Check in
+Check out
+Main → Branch
+Branch → Main
+Cost of sales
+Gross profit
+Tone
+Friendly
+Promotion
+Formal
+Copy
+Copied
+Cash flow today
+Cash flow this month
+Low margins & losses
+Top expenses
+COD / AR / AP watch
+Break-even / What-if
+Channels & staff
+Exchange rates
+Verify receipts and bank balances before deciding.
+Average cost per unit
+No data
+Net cash flow
+Inflows
+Outflows
+Recent activity
+COD pending
+Finance
+Home
+More
+In / Out
+Completed sales net of returns · expenses
+Receipts include VAT. Outflows include refunds, expenses, purchases and paid AP. Check for duplicate AP entries. Profit excludes VAT.
+Open shift · expected cash
+Overdue or due within 7 days
+Hide balances
+Show balances
+Review earliest due dates first.
+Manually recorded rates. Verify before use.
+Below 10% after discounts. Review prices before promotions.
+Compare invoices and remove duplicate charges before reducing the budget.
+Before overhead. Staff totals use assigned orders only.
+Break-even sales
+Constant volume and overhead. Break-even sales = expenses ÷ gross margin rate.
+Import share of cost %
+Use the bank-issued store QR. Verify recipient and payment manually.
+Market
+Stock
+Project overview
+[Recorded]
+Month
+Days
+Source
+Duties and fees (₭)
+AI Investment Hub
+Business health
+Demand forecast
+Receipt OCR
+Storefront preview
+Pilot testing
+Digital Commerce
+AI Business Intelligence
+Investment Intelligence
+ASEAN Connectivity
+Explore demo
+Sign in
+Back to app
+Separate receipts and stock records make reconciliation difficult.
+Track sales, stock and profit in one place.
+Local rules distinguish recorded figures from projections.
+Digital trade
+& AI for Lao SMEs
+Manage your shop, understand profit and compare investment plans using business data.
+SME challenges
+How it works
+Transparent AI
+Five-day totals
+Initial outlay
+Monthly sales
+Variable cost %
+Monthly fixed costs
+Best +20%
+Base
+Worst −20%
+New shop
+Expansion
+Sales scenario
+Constant sales and immediate collection. Excludes taxes, interest and residual value. Cash ROI = month 12 cumulative balance ÷ outlay.
+Cumulative cash flow
+No payback
+Net cash/month
+Payback
+Break-even sales/month
+Risk of diverting existing sales
+Launch demand may vary
+Liquidity
+Check receipts and outflows
+Review costs
+Selling above stock alert vs stocked SKUs. Review slow items.
+Growth
+Compare last two 15-day periods, −20% to +20%
+Check overdue share. No debt earns full points.
+Internal indicators. Clamp ratios to 0–1 and multiply by weight. Missing data suppresses total.
+Insufficient data for a reliable forecast
+Mean including zero days × horizon. Approx. ±1 SD assuming independent days and no seasonality.
+Backtest
+No sales
+Slow
+Best seller
+Why did profit change?
+Before discounts incl. delivery
+Completed orders and expenses. Accounting differences cannot prove external causes.
+Sales rose, profit fell
+Check the differences
+Largest negative impact
+Missing completed orders for comparison
+Local records may be incomplete. Verify before deciding.
+Please send a quotation.
+What is your minimum order?
+How much is shipping to Vientiane?
+When can you ship?
+Please provide an invoice and packing list.
+Commercial invoice
+Packing list
+Waybill
+Origin certificate
+Customs declaration
+Special permits
+Supplier
+Route
+Compare quotes
+Trade phrases
+Import/export checklist
+Verify by product and country
+Closing (min)
+Stock errors
+Order entry (min)
+Satisfaction (1–5)
+Before
+After
+Shop ID
+Pilot measurement form
+Architecture
+Current prototype
+Planned production
+Single device
+Multi-device sync
+Auto-backup
+Image reading requires a backend API. Review every line before saving.
+Load demo receipt
+Confirm stock receipt and purchase expense?
+Take photo
+Names and categories update inventory. Purchases are expensed through cost of sales only.
+Send image to /api/ocr-receipt?
+Track parcel
+Copy demo link
+Place COD order
+Local preview. Shared links open device-local demos. Orders do not sync.
+Host this file first, then enter its public URL.
+ລັອກແລ້ວ ລໍ 15 ນາທີ
+ຜິດ 5 ເທື່ອ ລັອກ 15 ນາທີ
+Incorrect PIN
+ຕັ້ງ PIN ໃໝ່
+ຢືນຢັນ PIN
+PIN ຕ້ອງກົງກັນ ແລະ ບໍ່ແມ່ນ 1234
+ເຕີມສາງ
+ບໍ່ມີຍອດໃນໄລຍະນີ້ ລອງໂປຣ
+ກຳໄລຂັ້ນຕົ້ນ
+ອັດຕາການຂາຍອອກ
+ຂາຍໃນໄລຍະ ÷ (ຂາຍ + ສາງຕອນນີ້)
+ຍອດຂາຍຕາມຊ່ອງທາງ ແລະ ໝວດ
+ສັດສ່ວນຍອດຂາຍຕາມໝວດ
+ອໍເດີຕາມສະຖານະ
+ສາງຕອນນີ້ ທຽບ ຂາຍແລ້ວ
+ສິນຄ້າຂາຍດີ / ຊ້າ (ຊິ້ນ)
+ໂຊຊຽວ
+＋ ປ້ອນຂໍ້ມູນ
+ຄາດຄະເນ ແລະ ຄຳແນະນຳ
+7 ມື້ໜ້າ (ປະມານ)
+ຄາດຄະເນຕ້ອງມີຍອດ 7 ມື້
+ການວິເຄາະເດີມ
+ການເຄື່ອນໄຫວ
+ໜ້າຮ້ານ
+ອອນລາຍ
+ຕາມຊ່ອງທາງ
+Plans
+Upgrade
+Renew
+Current plan
+Choose your plan
+Yearly
+Monthly
+Valid through
+Expired
+Activation code
+Activate
+Invalid code or wrong store
+Demo switch only. No charge.
+Copy purchase request
+This feature requires
+Simulate
+Store ID
+Send the request to LAOBIZ. Enter the code after payment verification. This browser only, no automatic renewal.
+Ask the owner to upgrade
+Included
+Copied
+Check plan and expiry
